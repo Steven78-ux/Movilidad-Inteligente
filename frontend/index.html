@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2a9d8f" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>Movilidad Inteligente</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <div id="map"></div>
+
+    <aside id="panel">
+      <h1>🚇 Movilidad Inteligente</h1>
+
+      <button id="locateBtn">📍 Usar mi ubicación</button>
+      <p class="hint">O haz clic en el mapa para simular tu ubicación.</p>
+
+      <div class="filters">
+        <button class="filter active" data-filter="all">Todos</button>
+        <button class="filter" data-filter="metro">Metro</button>
+        <button class="filter" data-filter="bus">Superficial</button>
+      </div>
+
+      <section id="etaPanel" class="eta-panel">
+        <p>Selecciona tu ubicación para ver los próximos arribos.</p>
+      </section>
+
+      <div class="legend">
+        <p><span class="swatch metro"></span> Metro</p>
+        <p><span class="swatch bus"></span> Superficial</p>
+        <p><span class="swatch stop"></span> Parada más cercana</p>
+        <p><span class="swatch user"></span> Tu ubicación</p>
+      </div>
+    </aside>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

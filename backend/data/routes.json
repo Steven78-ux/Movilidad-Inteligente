@@ -1,0 +1,30 @@
+[
+  {
+    "id": "metro1",
+    "name": "Metro de Maracaibo - Línea 1",
+    "type": "metro",
+    "color": "#e63946",
+    "stops": [
+      { "id": "m1-1", "name": "Altos de la Vanega", "lat": 10.5950, "lon": -71.6480 },
+      { "id": "m1-2", "name": "El Varillal",         "lat": 10.6070, "lon": -71.6390 },
+      { "id": "m1-3", "name": "Sabaneta",            "lat": 10.6190, "lon": -71.6300 },
+      { "id": "m1-4", "name": "Urdaneta",            "lat": 10.6330, "lon": -71.6180 },
+      { "id": "m1-5", "name": "Libertador",          "lat": 10.6420, "lon": -71.6115 },
+      { "id": "m1-6", "name": "Udón Pérez",          "lat": 10.6495, "lon": -71.6125 },
+      { "id": "m1-7", "name": "Maracaibo (Terminal)","lat": 10.6585, "lon": -71.6155 }
+    ]
+  },
+  {
+    "id": "bus1",
+    "name": "Ruta Superficial Av. Bella Vista",
+    "type": "bus",
+    "color": "#1d3557",
+    "stops": [
+      { "id": "b1-1", "name": "Plaza Baralt",        "lat": 10.6425, "lon": -71.6120 },
+      { "id": "b1-2", "name": "Av. 5 de Julio",      "lat": 10.6520, "lon": -71.6150 },
+      { "id": "b1-3", "name": "Av. Bella Vista",     "lat": 10.6650, "lon": -71.6180 },
+      { "id": "b1-4", "name": "C.C. Lago Mall",      "lat": 10.6850, "lon": -71.6180 },
+      { "id": "b1-5", "name": "Milagro Norte",       "lat": 10.7000, "lon": -71.6100 }
+    ]
+  }
+]

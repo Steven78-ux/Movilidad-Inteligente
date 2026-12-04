@@ -1,0 +1,10 @@
+{
+  "name": "Movilidad Inteligente",
+  "short_name": "MoviApp",
+  "description": "ETAs en tiempo real para Metro y transporte superficial",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2a9d8f",
+  "icons": []
+}
